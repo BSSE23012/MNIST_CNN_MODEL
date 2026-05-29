@@ -35,6 +35,11 @@ The model is trained on the **CIFAR-10** dataset (60,000 32x32 color images in 1
 
 ---
 
+### Overall Architecture
+Customized on the existing resnet-18 model
+
+![Model Architecture](assets/architecture_diagram.png)
+
 ## 🧪 Experimentation Path
 
 To find the optimal training configuration, several ablation studies were conducted:
@@ -98,5 +103,6 @@ Some classes (like Cars and Ships) are highly distinct, while biological classes
 ### Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-   cd YOUR_REPO_NAME
+   git clone https://github.com/BSSE23012/
+   MNIST_CNN_MODEL.git
+   cd MNIST_CNN_MODEL
